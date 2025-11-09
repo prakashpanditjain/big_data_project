@@ -25,7 +25,7 @@ dag = DAG(
 
 with ((dag)):
     from airflow.operators.python import PythonOperator
-    from dags.datapipeline.pipelinecode import CsvDataSource, ApiDataSource, DbDataSource
+    from dags.datapipeline.dataclass_codeplay import CsvDataSource, ApiDataSource, DbDataSource
 
     def run_csv_data_source():
         """
